@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BloodyMaya</string>
+    <string name="notification_channel_name">Blood Glucose Monitor</string>
+    <string name="notification_channel_description">Shows latest blood glucose reading</string>
+</resources>
